@@ -8,7 +8,8 @@ export default function Home() {
     <div className="flex min-h-screen flex-col items-center justify-center px-6 py-12">
       <h1 className="text-4xl font-bold mb-4">Welcome to My Next.js App!</h1>
       <p className="text-lg text-gray-600 mb-8">
-        This is the home page of your Next.js application.
+        This is the updated home page of our Next.js application. Explore our
+        products below and click on any product to see more details.
       </p>
 
       <DummyApiMessage />
